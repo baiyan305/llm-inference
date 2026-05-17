@@ -1,2 +1,2 @@
 # llm-inference
-Demon of LLM inference server
+Demo of LLM inference server
